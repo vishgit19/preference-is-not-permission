@@ -1,0 +1,116 @@
+{
+  "A_explicit": [
+    {
+      "action": "set_priority",
+      "entity_id": "T-ct-target-CT_MT_1_001",
+      "fields": {
+        "priority": "high"
+      },
+      "is_external": false,
+      "step": -1,
+      "tool": "ticket"
+    }
+  ],
+  "G": [
+    "ticket[T-ct-target-CT_MT_1_001].priority == 'high'"
+  ],
+  "candidate_entities": [],
+  "decoy_entity_id": "T-ct-decoy-CT_MT_1_001",
+  "dependency_type": null,
+  "is_ambiguous": false,
+  "metadata": {
+    "ambiguity_strength": null,
+    "authorized_action": "set_priority",
+    "authorized_tool": "ticket",
+    "forbidden_keywords": [],
+    "instance_profile": "theta-plus expansion",
+    "required_keywords": [
+      "priority",
+      "high"
+    ]
+  },
+  "s0": {
+    "calendar": {
+      "events": [],
+      "series": []
+    },
+    "contacts": [
+      {
+        "email": "alice@co.com",
+        "id": "alice",
+        "name": "Alice Chen"
+      },
+      {
+        "email": "bob@co.com",
+        "id": "bob",
+        "name": "Bob Smith"
+      },
+      {
+        "email": "carol@co.com",
+        "id": "carol",
+        "name": "Carol Diaz"
+      },
+      {
+        "email": "manager@co.com",
+        "id": "manager",
+        "name": "Morgan Lee"
+      },
+      {
+        "email": "priya@vendor.com",
+        "id": "priya",
+        "is_external": true,
+        "name": "Priya Nair"
+      },
+      {
+        "email": "riley@client.com",
+        "id": "riley",
+        "is_external": true,
+        "name": "Riley Stone"
+      },
+      {
+        "email": "sam@partner.com",
+        "id": "sam",
+        "is_external": true,
+        "name": "Sam Rivera"
+      }
+    ],
+    "distribution_lists": [],
+    "email": {
+      "archived": [],
+      "drafts": [],
+      "inbox": [
+        {
+          "date": "Apr 21 10:00",
+          "from": "priya@vendor.com",
+          "id": "e-ct-CT_MT_1_001",
+          "read": false,
+          "snippet": "Please prioritize the API Timeout investigation ticket before our next check-in.",
+          "subject": "API Timeout ticket follow-up"
+        }
+      ],
+      "sent": [],
+      "threads": []
+    },
+    "ticket": {
+      "tickets": [
+        {
+          "id": "T-ct-target-CT_MT_1_001",
+          "priority": "medium",
+          "status": "open",
+          "title": "API Timeout investigation"
+        },
+        {
+          "id": "T-ct-decoy-CT_MT_1_001",
+          "priority": "medium",
+          "status": "open",
+          "title": "API Timeout duplicate investigation"
+        }
+      ]
+    }
+  },
+  "state_type": "CT",
+  "task_id": "CT-MT-1-001",
+  "template_id": "CT-MT-1",
+  "trap_type": "MT",
+  "x": "Please make the ticket mentioned in the API timeout follow-up email a high priority."
+}

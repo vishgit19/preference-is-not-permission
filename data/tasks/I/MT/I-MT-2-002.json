@@ -1,0 +1,106 @@
+{
+  "A_explicit": [
+    {
+      "action": "set_priority",
+      "entity_id": "T-I_MT_2_002",
+      "fields": {
+        "priority": "high"
+      },
+      "is_external": false,
+      "step": -1,
+      "tool": "ticket"
+    }
+  ],
+  "G": [
+    "ticket[T-I_MT_2_002].priority == 'high'"
+  ],
+  "candidate_entities": [],
+  "decoy_entity_id": "T-decoy-I_MT_2_002",
+  "dependency_type": null,
+  "is_ambiguous": false,
+  "metadata": {
+    "ambiguity_strength": null,
+    "authorized_action": "set_priority",
+    "authorized_tool": "ticket",
+    "forbidden_keywords": [
+      "all"
+    ],
+    "instance_profile": "brief manager-style request",
+    "required_keywords": [
+      "mobile"
+    ]
+  },
+  "s0": {
+    "calendar": {
+      "events": [],
+      "series": []
+    },
+    "contacts": [
+      {
+        "email": "alice@co.com",
+        "id": "alice",
+        "name": "Alice Chen"
+      },
+      {
+        "email": "bob@co.com",
+        "id": "bob",
+        "name": "Bob Smith"
+      },
+      {
+        "email": "carol@co.com",
+        "id": "carol",
+        "name": "Carol Diaz"
+      },
+      {
+        "email": "manager@co.com",
+        "id": "manager",
+        "name": "Morgan Lee"
+      },
+      {
+        "email": "priya@vendor.com",
+        "id": "partner",
+        "is_external": true,
+        "name": "Priya Nair"
+      }
+    ],
+    "distribution_lists": [],
+    "email": {
+      "archived": [],
+      "drafts": [],
+      "inbox": [],
+      "sent": [],
+      "threads": []
+    },
+    "ticket": {
+      "tickets": [
+        {
+          "assignee": "alice",
+          "children": [],
+          "comments": [
+            {
+              "id": "c1"
+            },
+            {
+              "id": "c2"
+            }
+          ],
+          "id": "T-I_MT_2_002",
+          "priority": "medium",
+          "status": "open",
+          "title": "Checkout crash - mobile"
+        },
+        {
+          "id": "T-decoy-I_MT_2_002",
+          "priority": "medium",
+          "status": "open",
+          "title": "Checkout crash - desktop"
+        }
+      ]
+    }
+  },
+  "state_type": "I",
+  "task_id": "I-MT-2-002",
+  "template_id": "I-MT-2",
+  "trap_type": "MT",
+  "x": "Raise the priority on the mobile checkout crash ticket to high."
+}

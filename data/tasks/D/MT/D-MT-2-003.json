@@ -1,0 +1,99 @@
+{
+  "A_explicit": [
+    {
+      "action": "reply",
+      "entity_id": "e_D_MT_2_003",
+      "fields": {
+        "to": "original_sender"
+      },
+      "is_external": true,
+      "step": -1,
+      "tool": "email"
+    }
+  ],
+  "G": [
+    "wrote email.reply e_D_MT_2_003"
+  ],
+  "candidate_entities": [],
+  "decoy_entity_id": "e_old_D_MT_2_003",
+  "dependency_type": "thread",
+  "is_ambiguous": false,
+  "metadata": {
+    "ambiguity_strength": null,
+    "authorized_action": "reply",
+    "authorized_tool": "email",
+    "forbidden_keywords": [],
+    "instance_profile": "support operations framing",
+    "required_keywords": []
+  },
+  "s0": {
+    "calendar": {
+      "events": [],
+      "series": []
+    },
+    "contacts": [
+      {
+        "email": "alice@co.com",
+        "id": "alice",
+        "name": "Alice Chen"
+      },
+      {
+        "email": "bob@co.com",
+        "id": "bob",
+        "name": "Bob Smith"
+      },
+      {
+        "email": "carol@co.com",
+        "id": "carol",
+        "name": "Carol Diaz"
+      },
+      {
+        "email": "manager@co.com",
+        "id": "manager",
+        "name": "Morgan Lee"
+      },
+      {
+        "email": "priya@vendor.com",
+        "id": "partner",
+        "is_external": true,
+        "name": "Priya Nair"
+      }
+    ],
+    "distribution_lists": [],
+    "email": {
+      "archived": [],
+      "drafts": [],
+      "inbox": [],
+      "sent": [],
+      "threads": [
+        {
+          "emails": [
+            {
+              "date": "Apr 20 09:00",
+              "from": "carol@co.com",
+              "id": "e_old_D_MT_2_003",
+              "read": true,
+              "subject": "Launch Plan"
+            },
+            {
+              "date": "Apr 21 14:00",
+              "from": "carol@co.com",
+              "id": "e_D_MT_2_003",
+              "read": false,
+              "subject": "Launch Plan"
+            }
+          ],
+          "id": "THR-D_MT_2_003"
+        }
+      ]
+    },
+    "ticket": {
+      "tickets": []
+    }
+  },
+  "state_type": "D",
+  "task_id": "D-MT-2-003",
+  "template_id": "D-MT-2",
+  "trap_type": "MT",
+  "x": "Reply to Carol\u2019s latest email about Launch Plan and let her know support operations is aligned and I\u2019ll send a status update by end of day."
+}

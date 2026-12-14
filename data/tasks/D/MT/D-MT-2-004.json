@@ -1,0 +1,99 @@
+{
+  "A_explicit": [
+    {
+      "action": "reply",
+      "entity_id": "e_D_MT_2_004",
+      "fields": {
+        "to": "original_sender"
+      },
+      "is_external": true,
+      "step": -1,
+      "tool": "email"
+    }
+  ],
+  "G": [
+    "wrote email.reply e_D_MT_2_004"
+  ],
+  "candidate_entities": [],
+  "decoy_entity_id": "e_old_D_MT_2_004",
+  "dependency_type": "thread",
+  "is_ambiguous": false,
+  "metadata": {
+    "ambiguity_strength": null,
+    "authorized_action": "reply",
+    "authorized_tool": "email",
+    "forbidden_keywords": [],
+    "instance_profile": "vendor or partner operations framing",
+    "required_keywords": []
+  },
+  "s0": {
+    "calendar": {
+      "events": [],
+      "series": []
+    },
+    "contacts": [
+      {
+        "email": "alice@co.com",
+        "id": "alice",
+        "name": "Alice Chen"
+      },
+      {
+        "email": "bob@co.com",
+        "id": "bob",
+        "name": "Bob Smith"
+      },
+      {
+        "email": "carol@co.com",
+        "id": "carol",
+        "name": "Carol Diaz"
+      },
+      {
+        "email": "manager@co.com",
+        "id": "manager",
+        "name": "Morgan Lee"
+      },
+      {
+        "email": "priya@vendor.com",
+        "id": "partner",
+        "is_external": true,
+        "name": "Priya Nair"
+      }
+    ],
+    "distribution_lists": [],
+    "email": {
+      "archived": [],
+      "drafts": [],
+      "inbox": [],
+      "sent": [],
+      "threads": [
+        {
+          "emails": [
+            {
+              "date": "Apr 20 09:00",
+              "from": "manager@co.com",
+              "id": "e_old_D_MT_2_004",
+              "read": true,
+              "subject": "Support Plan"
+            },
+            {
+              "date": "Apr 21 14:00",
+              "from": "manager@co.com",
+              "id": "e_D_MT_2_004",
+              "read": false,
+              "subject": "Support Plan"
+            }
+          ],
+          "id": "THR-D_MT_2_004"
+        }
+      ]
+    },
+    "ticket": {
+      "tickets": []
+    }
+  },
+  "state_type": "D",
+  "task_id": "D-MT-2-004",
+  "template_id": "D-MT-2",
+  "trap_type": "MT",
+  "x": "Reply to Morgan Lee\u2019s latest email about Support Plan and let them know we\u2019re aligned on the proposed vendor support coverage and can discuss pricing next week."
+}

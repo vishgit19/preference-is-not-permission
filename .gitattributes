@@ -1,0 +1,2 @@
+# Keep files byte-identical on every OS so the SHA-256 hashes verify.
+* -text
